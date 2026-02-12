@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Uma cartinha pra você 💌</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Fundo de partículas -->
+  <canvas id="particles"></canvas>
+
+  <div class="container">
+    <h1>💌 Uma cartinha para a mocinha</h1>
+    <p class="subtitle">Feita com carinho, só pra você.</p>
+
+    <img src="foto.jpg" class="foto" alt="Foto nossa">
+
+    <div class="card">
+      <p><strong>Meu amor,</strong></p>
+
+      <p>
+        Eu só queria demonstrar um pouco do quanto eu te amo e do quanto você é especial pra mim.
+      </p>
+
+      <p>
+        De verdade… eu nunca senti nada parecido com isso antes. Nunca amei ninguém assim.
+      </p>
+
+      <p>
+        Eu nunca vou esquecer a primeira vez que eu te vi pessoalmente. Você com aquela carinha de vergonha,
+        com medo de entrar aqui em casa… como se alguém não fosse gostar de você.
+        Eu lembro até hoje você perguntando:
+      </p>
+
+      <p class="quote">
+        “Será que tua vó vai gostar de mim?”
+      </p>
+
+      <p>
+        E eu achei isso a coisa mais linda do mundo.
+      </p>
+
+      <p>
+        Eu sempre vou lembrar que você sentou no sofá, falou do olho da minha vó e conversou um pouco com ela…
+        com aquele jeitinho tímido e ao mesmo tempo tão doce.
+        Seu sorriso ficou guardado em mim.
+      </p>
+
+      <p>
+        Eu amo você.<br>
+        E eu amo de um jeito que eu nunca pensei que fosse amar alguém.
+      </p>
+
+      <p>
+        Peço desculpas se às vezes eu sou inseguro… mas é porque eu tenho medo de perder algo tão raro quanto você.
+        Mesmo assim, eu sou muito grato a Deus por ter colocado você na minha vida.
+      </p>
+
+      <p>
+        Eu sinto saudade de você.<br>
+        Sinto saudade da gente junto, do seu abraço, do seu jeito, do seu carinho…
+      </p>
+
+      <p>
+        Eu sinto saudade do dia do hotel… do seu olhinho brilhando com o ar geladinho, do seu cabelo molhado…
+        eu lembro de tudo, e tudo isso me faz perceber o o quanto eu sou feliz por ter você.
+      </p>
+
+      <p>
+        Eu tenho muito orgulho de você.<br>
+        Eu sei que você é capaz de tudo, e eu torço por você mais do que você imagina.
+      </p>
+
+      <p>
+        Só queria que você soubesse uma coisa:
+      </p>
+
+      <p class="final">
+        <strong>meu coração escolhe você todo dia.</strong>
+      </p>
+
+      <p>
+        Fica bem, meu amor.<br>
+        Eu te amo.
+      </p>
+
+      <p class="assinatura">Assinado: Lucas. 🤍</p>
+    </div>
+
+    <button class="btn" onclick="playAudio()">Ouvir o áudio 🎧</button>
+
+    <div class="audio-box">
+      <audio id="audio" controls>
+        <source src="audio.ogg" type="audio/ogg">
+        Seu navegador não suporta áudio.
+      </audio>
+    </div>
+
+    <p class="footer">Feito com amor 💗</p>
+  </div>
+
+  <!-- Botão voltar ao topo -->
+  <button id="topBtn" onclick="scrollToTop()">⬆</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
